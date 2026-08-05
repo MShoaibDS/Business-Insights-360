@@ -25,7 +25,7 @@ Track Forecast Accuracy, Net Error, and Absolute Error metrics. Observe Accuracy
 Executive View: Developed an executive dashboard for real-time performance monitoring
 Developed an executive dashboard for real-time performance monitoring. Shows revenue by division, customers , products and channels.
 
-Skills
+Skills:
 
 Power BI fundamentals
 Creating calcualted columns and DAX measures
@@ -36,14 +36,14 @@ Page navigation with buttons
 PowerBI services for publishing and sharing reports online
 Auto refresh setup for data through gateway
 
-Technical Advancements
+Technical Advancements:
 
 PowerBI Desktop
 PowerBI Service
 Power Query
 DAX studio
 
-Business Terminology
+Business Terminology:
 
 Net sales and Net Invoice Sales
 Gross Margin and Gross Margin %
@@ -55,7 +55,7 @@ Variance and Targets
 YTG (year to go)
 YTD ( year to date)
 
-Bussiness Impact
+Bussiness Impact:
 
 - Consolidated Finance, Sales, Marketing, Supply Chain, and Executive reporting into one analytics platform.
 - Built interactive dashboards to enable KPI monitoring across multiple business functions.
